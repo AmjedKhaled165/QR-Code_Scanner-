@@ -1,0 +1,415 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>how to Archives - ScanQR Blog</title>
+	<atom:link href="https://scanqr.org/blog/category/how-to/feed/" rel="self" type="application/rss+xml" />
+	<link>https://scanqr.org/blog/category/how-to/</link>
+	<description>QR Code and more!</description>
+	<lastBuildDate>Thu, 27 Nov 2025 06:28:08 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=6.9</generator>
+
+<image>
+	<url>https://scanqr.org/blog/wp-content/uploads/2022/07/cropped-favicon-32x32.png</url>
+	<title>how to Archives - ScanQR Blog</title>
+	<link>https://scanqr.org/blog/category/how-to/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>How to Scan a QR Code</title>
+		<link>https://scanqr.org/blog/how-to-scan-a-qr-code/</link>
+		
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<pubDate>Thu, 27 Nov 2025 06:23:06 +0000</pubDate>
+				<category><![CDATA[how to]]></category>
+		<category><![CDATA[qr code scanner]]></category>
+		<guid isPermaLink="false">https://scanqr.org/blog/?p=25</guid>
+
+					<description><![CDATA[<p>You can scan a QR code in three simple and easy ways, depending on what device or method works best</p>
+<p>The post <a href="https://scanqr.org/blog/how-to-scan-a-qr-code/">How to Scan a QR Code</a> appeared first on <a href="https://scanqr.org/blog">ScanQR Blog</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>You can scan a QR code in three simple and easy ways, depending on what device or method works best for you:</p>
+
+
+
+<ol class="wp-block-list">
+<li><strong>Using Online Scanner<br></strong>Perfect when you don’t want to install an app, or you’re using a laptop/PC.</li>
+
+
+
+<li><strong>Using a QR Scanner App<br></strong>Best for fast scanning, gallery scanning, batch scanning, and additional features.</li>
+
+
+
+<li><strong>Using Google Lens<br></strong>Useful if you want a built-in option on most Android phones.</li>
+</ol>
+
+
+
+<h2 class="wp-block-heading">Video tutorial</h2>
+
+
+
+<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<iframe title="How to Scan QR Code From Gallery on iPhone, Android and Laptop" width="810" height="456" src="https://www.youtube.com/embed/Mpl2Xmlgj-E?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div><figcaption class="wp-element-caption">How to scan a qr code</figcaption></figure>
+
+
+
+<p>If you prefer written instructions, then continue reading.</p>
+
+
+
+<h2 class="wp-block-heading">How to Scan a QR Code Online</h2>
+
+
+
+<p>First, if you don’t want to install an app, you can scan a QR code directly from your browser. ScanQR.org works on mobile, laptop, and PC, and it’s one of the easiest ways to scan a QR code online.</p>
+
+
+
+<h2 class="wp-block-heading">Scan a QR Code from an Image</h2>
+
+
+
+<p>If you want to scan a qr code from an image, you can simply upload the image or screenshot to online image qr scanner. The steps to scan them are given below.</p>
+
+
+
+<h3 class="wp-block-heading">Step 1. Open the ScanQR.org</h3>
+
+
+
+<p>Go to scanqr.org on your phone or computer.</p>
+
+
+
+<figure class="wp-block-image size-large"><img fetchpriority="high" decoding="async" width="1024" height="551" src="https://scanqr.org/blog/wp-content/uploads/2025/11/open-scanqr-org-1024x551.webp" alt="ScanQR homepage with options to scan or generate QR codes" class="wp-image-46" srcset="https://scanqr.org/blog/wp-content/uploads/2025/11/open-scanqr-org-1024x551.webp 1024w, https://scanqr.org/blog/wp-content/uploads/2025/11/open-scanqr-org-300x162.webp 300w, https://scanqr.org/blog/wp-content/uploads/2025/11/open-scanqr-org-768x414.webp 768w, https://scanqr.org/blog/wp-content/uploads/2025/11/open-scanqr-org.webp 1300w" sizes="(max-width: 1024px) 100vw, 1024px" /><figcaption class="wp-element-caption">ScanQR homepage with options to scan or generate QR codes</figcaption></figure>
+
+
+
+<h3 class="wp-block-heading">Step 2. Select QR Image</h3>
+
+
+
+<p>If your QR code is in a photo or screenshot, click select QR image. Choose the image from your gallery or drag and drop it. ScanQR.org will read the QR code instantly.</p>
+
+
+
+<figure class="wp-block-image size-large"><img decoding="async" width="1024" height="551" src="https://scanqr.org/blog/wp-content/uploads/2025/11/upload-an-image-to-scan-1024x551.webp" alt="qr image upload area or drag and drop zone" class="wp-image-43" srcset="https://scanqr.org/blog/wp-content/uploads/2025/11/upload-an-image-to-scan-1024x551.webp 1024w, https://scanqr.org/blog/wp-content/uploads/2025/11/upload-an-image-to-scan-300x162.webp 300w, https://scanqr.org/blog/wp-content/uploads/2025/11/upload-an-image-to-scan-768x414.webp 768w, https://scanqr.org/blog/wp-content/uploads/2025/11/upload-an-image-to-scan.webp 1300w" sizes="(max-width: 1024px) 100vw, 1024px" /><figcaption class="wp-element-caption">qr image upload area or drag and drop zone</figcaption></figure>
+
+
+
+<h3 class="wp-block-heading">Step 3. View your result</h3>
+
+
+
+<p>When the QR code is scanned, the result shows up right away in the &#8220;Scanned Data&#8221; card. So, you can simply copy or open the URL.</p>
+
+
+
+<figure class="wp-block-image size-large"><img loading="lazy" decoding="async" width="1024" height="551" src="https://scanqr.org/blog/wp-content/uploads/2025/11/scanned-qr-code-from-image-1024x551.webp" alt="qr image scan result" class="wp-image-48" srcset="https://scanqr.org/blog/wp-content/uploads/2025/11/scanned-qr-code-from-image-1024x551.webp 1024w, https://scanqr.org/blog/wp-content/uploads/2025/11/scanned-qr-code-from-image-300x162.webp 300w, https://scanqr.org/blog/wp-content/uploads/2025/11/scanned-qr-code-from-image-768x414.webp 768w, https://scanqr.org/blog/wp-content/uploads/2025/11/scanned-qr-code-from-image.webp 1300w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><figcaption class="wp-element-caption">qr image scan result</figcaption></figure>
+
+
+
+<h2 class="wp-block-heading">Scan QR Using Your Webcam</h2>
+
+
+
+<p>To scan a qr code using webcam you can use the online qr camera scanner tool. It allows you to use your webcam to scan any qr code.</p>
+
+
+
+<h3 class="wp-block-heading">Step 1. Open camera</h3>
+
+
+
+<p>First, Click the &#8220;Open Camera&#8221; button.</p>
+
+
+
+<figure class="wp-block-image size-large"><img loading="lazy" decoding="async" width="1024" height="551" src="https://scanqr.org/blog/wp-content/uploads/2025/11/click-open-camera-in-webcam-scan-1024x551.webp" alt="camera scanner openning" class="wp-image-51" srcset="https://scanqr.org/blog/wp-content/uploads/2025/11/click-open-camera-in-webcam-scan-1024x551.webp 1024w, https://scanqr.org/blog/wp-content/uploads/2025/11/click-open-camera-in-webcam-scan-300x162.webp 300w, https://scanqr.org/blog/wp-content/uploads/2025/11/click-open-camera-in-webcam-scan-768x414.webp 768w, https://scanqr.org/blog/wp-content/uploads/2025/11/click-open-camera-in-webcam-scan.webp 1300w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><figcaption class="wp-element-caption">camera scanner openning</figcaption></figure>
+
+
+
+<h3 class="wp-block-heading">Step 2. Allow camera access</h3>
+
+
+
+<p>Next, you’ll see a camera permission pop-up. Tap Allow so the website can scan the QR code.</p>
+
+
+
+<figure class="wp-block-image size-large"><img loading="lazy" decoding="async" width="1024" height="551" src="https://scanqr.org/blog/wp-content/uploads/2025/11/scanqr-org-camera-popup-1024x551.webp" alt="Camera permission popup for ScanQR.org" class="wp-image-37" srcset="https://scanqr.org/blog/wp-content/uploads/2025/11/scanqr-org-camera-popup-1024x551.webp 1024w, https://scanqr.org/blog/wp-content/uploads/2025/11/scanqr-org-camera-popup-300x162.webp 300w, https://scanqr.org/blog/wp-content/uploads/2025/11/scanqr-org-camera-popup-768x414.webp 768w, https://scanqr.org/blog/wp-content/uploads/2025/11/scanqr-org-camera-popup.webp 1300w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><figcaption class="wp-element-caption">Camera permission popup for ScanQR.org</figcaption></figure>
+
+
+
+<h3 class="wp-block-heading">Step 3. Scan the QR code</h3>
+
+
+
+<p>Place the QR code inside the camera frame. The qr reader detects it automatically within seconds.</p>
+
+
+
+<figure class="wp-block-image size-large"><img loading="lazy" decoding="async" width="1024" height="551" src="https://scanqr.org/blog/wp-content/uploads/2025/11/scanqr.org-live-webcam-scan-1024x551.webp" alt="Live webcam scanning a QR code on scanqr.org" class="wp-image-35" srcset="https://scanqr.org/blog/wp-content/uploads/2025/11/scanqr.org-live-webcam-scan-1024x551.webp 1024w, https://scanqr.org/blog/wp-content/uploads/2025/11/scanqr.org-live-webcam-scan-300x162.webp 300w, https://scanqr.org/blog/wp-content/uploads/2025/11/scanqr.org-live-webcam-scan-768x414.webp 768w, https://scanqr.org/blog/wp-content/uploads/2025/11/scanqr.org-live-webcam-scan.webp 1300w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><figcaption class="wp-element-caption">Live webcam scanning a QR code on scanqr.org</figcaption></figure>
+
+
+
+<h3 class="wp-block-heading">Step 4. View your result</h3>
+
+
+
+<p>The result shows up instantly, and you can open it or copy it.</p>
+
+
+
+<figure class="wp-block-image size-full"><img loading="lazy" decoding="async" width="692" height="493" src="https://scanqr.org/blog/wp-content/uploads/2025/11/result-of-scan-qr-e1764222635397.webp" alt="Scanned QR code result showing a highlighted URL" class="wp-image-49" srcset="https://scanqr.org/blog/wp-content/uploads/2025/11/result-of-scan-qr-e1764222635397.webp 692w, https://scanqr.org/blog/wp-content/uploads/2025/11/result-of-scan-qr-e1764222635397-300x214.webp 300w" sizes="auto, (max-width: 692px) 100vw, 692px" /><figcaption class="wp-element-caption">Scanned QR code result showing a highlighted URL</figcaption></figure>
+
+
+
+<h2 class="wp-block-heading">How to Scan a QR Code Using the ScanQR App</h2>
+
+
+
+<p>If you don’t want to use online tool, you can just use the ScanQR app on your phone. It’s easy to use and gives instant results.</p>
+
+
+
+<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<iframe loading="lazy" title="How to Scan QR Code on Android Phone" width="810" height="456" src="https://www.youtube.com/embed/4RPAS8uWIPc?feature=oembed" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div></figure>
+
+
+
+<h3 class="wp-block-heading">Step 1. Open the ScanQR app</h3>
+
+
+
+<p>Open the Scanqr app on your Android mobile.</p>
+
+
+<div class="wp-block-image is-style-default">
+<figure class="aligncenter size-full is-resized"><img loading="lazy" decoding="async" width="800" height="1600" src="https://scanqr.org/blog/wp-content/uploads/2025/11/open-scanqr-app-on-mobile.webp" alt="scanqr app icon" class="wp-image-33" style="width:335px;height:auto" srcset="https://scanqr.org/blog/wp-content/uploads/2025/11/open-scanqr-app-on-mobile.webp 800w, https://scanqr.org/blog/wp-content/uploads/2025/11/open-scanqr-app-on-mobile-150x300.webp 150w, https://scanqr.org/blog/wp-content/uploads/2025/11/open-scanqr-app-on-mobile-512x1024.webp 512w, https://scanqr.org/blog/wp-content/uploads/2025/11/open-scanqr-app-on-mobile-768x1536.webp 768w" sizes="auto, (max-width: 800px) 100vw, 800px" /><figcaption class="wp-element-caption">scanqr app icon</figcaption></figure>
+</div>
+
+
+<h3 class="wp-block-heading">Step 2. Allow camera access</h3>
+
+
+
+<p>The first time you use it, the app will ask to use your camera. Tap Allow so it can scan QR codes.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-large is-resized"><img loading="lazy" decoding="async" width="433" height="1024" src="https://scanqr.org/blog/wp-content/uploads/2025/11/app-asking-for-camera-permission-433x1024.webp" alt="camera permission request" class="wp-image-28" style="width:318px;height:auto" srcset="https://scanqr.org/blog/wp-content/uploads/2025/11/app-asking-for-camera-permission-433x1024.webp 433w, https://scanqr.org/blog/wp-content/uploads/2025/11/app-asking-for-camera-permission-127x300.webp 127w, https://scanqr.org/blog/wp-content/uploads/2025/11/app-asking-for-camera-permission-650x1536.webp 650w, https://scanqr.org/blog/wp-content/uploads/2025/11/app-asking-for-camera-permission.webp 677w" sizes="auto, (max-width: 433px) 100vw, 433px" /><figcaption class="wp-element-caption">camera permission request</figcaption></figure>
+</div>
+
+
+<h3 class="wp-block-heading">Step 3. Scan QR code</h3>
+
+
+
+<p>Point your camera at the QR code and keep it steady. The app will scan it automatically within a second.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-large is-resized"><img loading="lazy" decoding="async" width="512" height="1024" src="https://scanqr.org/blog/wp-content/uploads/2025/11/scan-qr-using-app-512x1024.webp" alt="qr code scanner screen" class="wp-image-39" style="width:340px;height:auto" srcset="https://scanqr.org/blog/wp-content/uploads/2025/11/scan-qr-using-app-512x1024.webp 512w, https://scanqr.org/blog/wp-content/uploads/2025/11/scan-qr-using-app-150x300.webp 150w, https://scanqr.org/blog/wp-content/uploads/2025/11/scan-qr-using-app-768x1536.webp 768w, https://scanqr.org/blog/wp-content/uploads/2025/11/scan-qr-using-app.webp 800w" sizes="auto, (max-width: 512px) 100vw, 512px" /><figcaption class="wp-element-caption">qr code scanner </figcaption></figure>
+</div>
+
+
+<h3 class="wp-block-heading">Step 4. See your result</h3>
+
+
+
+<p>Once the scan is complete, the result appears instantly. You can open it, copy it, and share it.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-large is-resized"><img loading="lazy" decoding="async" width="512" height="1024" src="https://scanqr.org/blog/wp-content/uploads/2025/11/qr-scanning-result-using-app-512x1024.webp" alt="qr code scan result " class="wp-image-34" style="width:442px;height:auto" srcset="https://scanqr.org/blog/wp-content/uploads/2025/11/qr-scanning-result-using-app-512x1024.webp 512w, https://scanqr.org/blog/wp-content/uploads/2025/11/qr-scanning-result-using-app-150x300.webp 150w, https://scanqr.org/blog/wp-content/uploads/2025/11/qr-scanning-result-using-app-768x1536.webp 768w, https://scanqr.org/blog/wp-content/uploads/2025/11/qr-scanning-result-using-app.webp 800w" sizes="auto, (max-width: 512px) 100vw, 512px" /><figcaption class="wp-element-caption">qr code scan result </figcaption></figure>
+</div>
+
+
+<h3 class="wp-block-heading">Scan from the gallery (Optional) </h3>
+
+
+
+<p>Next, if the QR code is in a screenshot or photo, open the ScanQR app and use the Gallery Scan option. Choose the image, and the app will automatically detect the QR code.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-large is-resized"><img loading="lazy" decoding="async" width="512" height="1024" src="https://scanqr.org/blog/wp-content/uploads/2025/11/scan-qr-from-an-image-using-app-512x1024.webp" alt="image qr scan option" class="wp-image-36" style="width:376px;height:auto" srcset="https://scanqr.org/blog/wp-content/uploads/2025/11/scan-qr-from-an-image-using-app-512x1024.webp 512w, https://scanqr.org/blog/wp-content/uploads/2025/11/scan-qr-from-an-image-using-app-150x300.webp 150w, https://scanqr.org/blog/wp-content/uploads/2025/11/scan-qr-from-an-image-using-app-768x1536.webp 768w, https://scanqr.org/blog/wp-content/uploads/2025/11/scan-qr-from-an-image-using-app.webp 800w" sizes="auto, (max-width: 512px) 100vw, 512px" /><figcaption class="wp-element-caption">image qr scan option</figcaption></figure>
+</div>
+
+
+<h2 class="wp-block-heading">How to Scan a QR Code Using Google Lens</h2>
+
+
+
+<p>If you don’t want to use a website or install an app, Google Lens is an easy built-in option available on most Android phones. It scans QR codes straight from your camera.</p>
+
+
+
+<h3 class="wp-block-heading">Step 1. Open your camera or Google Lens.</h3>
+
+
+
+<p>First, if you’re using an iPhone, just open the Camera. On Android, open Google Lens to scan the QR code.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-large is-resized"><img loading="lazy" decoding="async" width="512" height="1024" src="https://scanqr.org/blog/wp-content/uploads/2025/11/open-google-lens-icon-512x1024.webp" alt="google lense app icon" class="wp-image-31" style="width:316px;height:auto" srcset="https://scanqr.org/blog/wp-content/uploads/2025/11/open-google-lens-icon-512x1024.webp 512w, https://scanqr.org/blog/wp-content/uploads/2025/11/open-google-lens-icon-150x300.webp 150w, https://scanqr.org/blog/wp-content/uploads/2025/11/open-google-lens-icon-768x1536.webp 768w, https://scanqr.org/blog/wp-content/uploads/2025/11/open-google-lens-icon.webp 800w" sizes="auto, (max-width: 512px) 100vw, 512px" /><figcaption class="wp-element-caption">google lense app</figcaption></figure>
+</div>
+
+
+<h3 class="wp-block-heading">Step 2. Point your camera at the QR code</h3>
+
+
+
+<p>Hold your phone so that the QR code is clearly visible within the frame. Lens will detect it automatically.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-large is-resized"><img loading="lazy" decoding="async" width="512" height="1024" src="https://scanqr.org/blog/wp-content/uploads/2025/11/scan-qr-using-google-lens-512x1024.webp" alt="qr code scanning in google lense" class="wp-image-40" style="width:343px;height:auto" srcset="https://scanqr.org/blog/wp-content/uploads/2025/11/scan-qr-using-google-lens-512x1024.webp 512w, https://scanqr.org/blog/wp-content/uploads/2025/11/scan-qr-using-google-lens-150x300.webp 150w, https://scanqr.org/blog/wp-content/uploads/2025/11/scan-qr-using-google-lens-768x1536.webp 768w, https://scanqr.org/blog/wp-content/uploads/2025/11/scan-qr-using-google-lens.webp 800w" sizes="auto, (max-width: 512px) 100vw, 512px" /><figcaption class="wp-element-caption">qr code scanning in google lense</figcaption></figure>
+</div>
+
+
+<h3 class="wp-block-heading">Step 3. Result after scanning</h3>
+
+
+
+<p>A result will appear on the screen. Just tap it to open, copy, or share.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-large"><img loading="lazy" decoding="async" width="512" height="1024" src="https://scanqr.org/blog/wp-content/uploads/2025/11/google-lens-qr-scan-result-512x1024.webp" alt="qr code scanning in google lense" class="wp-image-30" srcset="https://scanqr.org/blog/wp-content/uploads/2025/11/google-lens-qr-scan-result-512x1024.webp 512w, https://scanqr.org/blog/wp-content/uploads/2025/11/google-lens-qr-scan-result-150x300.webp 150w, https://scanqr.org/blog/wp-content/uploads/2025/11/google-lens-qr-scan-result-768x1536.webp 768w, https://scanqr.org/blog/wp-content/uploads/2025/11/google-lens-qr-scan-result.webp 800w" sizes="auto, (max-width: 512px) 100vw, 512px" /><figcaption class="wp-element-caption">qr code scanning in google lense</figcaption></figure>
+</div>
+
+
+<h3 class="wp-block-heading">Scan your photos (Optional) </h3>
+
+
+
+<p>Open Google Lens, tap Photos, and select your image — the QR code will be scanned automatically.</p>
+
+
+<div class="wp-block-image">
+<figure class="aligncenter size-large is-resized"><img loading="lazy" decoding="async" width="512" height="1024" src="https://scanqr.org/blog/wp-content/uploads/2025/11/google-lens-gallery-option-512x1024.webp" alt="google lense image scan option" class="wp-image-29" style="width:352px;height:auto" srcset="https://scanqr.org/blog/wp-content/uploads/2025/11/google-lens-gallery-option-512x1024.webp 512w, https://scanqr.org/blog/wp-content/uploads/2025/11/google-lens-gallery-option-150x300.webp 150w, https://scanqr.org/blog/wp-content/uploads/2025/11/google-lens-gallery-option-768x1536.webp 768w, https://scanqr.org/blog/wp-content/uploads/2025/11/google-lens-gallery-option.webp 800w" sizes="auto, (max-width: 512px) 100vw, 512px" /><figcaption class="wp-element-caption">google lense image scan option</figcaption></figure>
+</div>
+
+
+<p>That’s it! Now you know how to scan any QR code using three different methods, and exactly what steps are required for each one. I hope this tutorial has helped you. Please share it with your friends too!</p>
+<p>The post <a href="https://scanqr.org/blog/how-to-scan-a-qr-code/">How to Scan a QR Code</a> appeared first on <a href="https://scanqr.org/blog">ScanQR Blog</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>How to Scan a QR Code on a Laptop</title>
+		<link>https://scanqr.org/blog/scan-qrcode-laptop/</link>
+		
+		<dc:creator><![CDATA[admin]]></dc:creator>
+		<pubDate>Mon, 25 Jul 2022 19:52:04 +0000</pubDate>
+				<category><![CDATA[how to]]></category>
+		<guid isPermaLink="false">https://scanqr.org/blog/?p=10</guid>
+
+					<description><![CDATA[<p>Today we will learn how to scan a QR code on a laptop or computer. QR code scanner app can</p>
+<p>The post <a href="https://scanqr.org/blog/scan-qrcode-laptop/">How to Scan a QR Code on a Laptop</a> appeared first on <a href="https://scanqr.org/blog">ScanQR Blog</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<p>Today we will learn how to scan a QR code on a laptop or computer. QR code scanner app can read QR codes on mobile devices. Also, modern phones have built-in reader cameras. However, very few know how to scan them on laptops or computers.</p>
+
+
+
+<p>It is super easy to scan a QR code on a laptop. Firstly, you must have an internet connection as we will use a web app. The web app is free, also no registration is required.</p>
+
+
+
+<p>There are two ways to scan QR codes on the laptop.</p>
+
+
+
+<ul class="wp-block-list"><li>Scan QR code from the Image.</li><li>Scan QR code with webcam.</li></ul>
+
+
+
+<h2 class="wp-block-heading">Scan QR code from the Image</h2>
+
+
+
+<p>You can scan a QR code from any image or screenshot. Here is how to do it.</p>
+
+
+
+<ol class="wp-block-list"><li>Firstly, connect your laptop to an internet connection.</li><li>Visit scanqr.org</li><li>Select &#8220;Scan QR Code from Image.&#8221;</li><li>Now drag and drop any QR image file.</li><li>Copy scanned results from the results tab.</li></ol>
+
+
+
+<div class="wp-block-buttons is-layout-flex wp-block-buttons-is-layout-flex">
+<div class="wp-block-button"><a class="wp-block-button__link" href="http://scanqr.org" target="_blank" rel="noreferrer noopener">Scan Now</a></div>
+</div>
+
+
+
+<h2 class="wp-block-heading">Scan a QR code on a laptop with a webcam</h2>
+
+
+
+<p>A webcam is required to scan the QR code. Here is how you can use a laptop&#8217;s webcam to read QR codes.</p>
+
+
+
+<ol class="wp-block-list"><li>Firstly, make sure you have an internet connection.</li><li>Now visit <a href="http://scanqr.org" target="_blank" rel="noreferrer noopener">scanqr.org</a></li><li>Choose &#8221; Webcam QR Code Scanner&#8221;</li><li>Click open the camera.</li><li>Now show and align your QR code into the scanner frame.</li><li>The scanning results will pop up in the results tab.</li></ol>
+
+
+
+<div class="wp-block-buttons is-layout-flex wp-block-buttons-is-layout-flex">
+<div class="wp-block-button"><a class="wp-block-button__link" href="scanqr.org">Scan Now</a></div>
+</div>
+
+
+
+<h2 class="wp-block-heading">How to read the scanned results?</h2>
+
+
+
+<p>The scanned results are usually easy to understand. A QR code with content type text or URL will show text/URL as a result box. Similarly, a phone number will show up in the following format.</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow"><p>tel: &lt;number&gt;</p><cite>Phone number format</cite></blockquote>
+
+
+
+<p><br>Other QR code types explanation is in the graphic below.</p>
+
+
+
+<figure class="wp-block-image size-large"><img loading="lazy" decoding="async" width="1024" height="683" src="https://scanqr.org/blog/wp-content/uploads/2022/07/qr-types-uses-examples-1024x683.webp" alt="How to Scan a QR Code on a Laptop or Computer" class="wp-image-12" srcset="https://scanqr.org/blog/wp-content/uploads/2022/07/qr-types-uses-examples-1024x683.webp 1024w, https://scanqr.org/blog/wp-content/uploads/2022/07/qr-types-uses-examples-300x200.webp 300w, https://scanqr.org/blog/wp-content/uploads/2022/07/qr-types-uses-examples-768x512.webp 768w, https://scanqr.org/blog/wp-content/uploads/2022/07/qr-types-uses-examples-120x80.webp 120w, https://scanqr.org/blog/wp-content/uploads/2022/07/qr-types-uses-examples.webp 1200w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /><figcaption>How to Scan a QR Code on a Laptop or Computer
+</figcaption></figure>
+
+
+
+<p>That&#8217;s it for today! Now you know how to scan a QR code on a laptop. To learn more about QR codes, keep following this blog. You can simply, bookmark it for later.</p>
+<p>The post <a href="https://scanqr.org/blog/scan-qrcode-laptop/">How to Scan a QR Code on a Laptop</a> appeared first on <a href="https://scanqr.org/blog">ScanQR Blog</a>.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,147 @@
+﻿<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <title id="page-title">Article Viewer - ScanQR Blog</title>
+  <link href="../assets/css/blog_wp-content_fonts_2601d50b35e76164a9b7534df91d228c.css" rel="stylesheet"
+    type="text/css" />
+  <link href="../assets/css/blog_wp-content_themes_maxwell_style.css" rel="stylesheet" type="text/css" />
+  <style>
+    .site-title,
+    .site-description {
+      position: absolute;
+      clip: rect(1px, 1px, 1px, 1px);
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+
+    .dynamic-article-header {
+      margin-bottom: 2rem;
+    }
+
+    .featured-image {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin-bottom: 1.5rem;
+    }
+
+    #article-content {
+      line-height: 1.8;
+      font-size: 1.1rem;
+    }
+  </style>
+</head>
+
+<body
+  class="post-template-default single single-post postid-25 single-format-standard custom-background wp-custom-logo wp-embed-responsive wp-theme-maxwell post-layout-one-column">
+  <div class="hfeed site" id="page">
+    <header class="site-header clearfix" id="masthead" role="banner">
+      <div class="header-main container clearfix">
+        <div class="site-branding clearfix" id="logo">
+          <a class="custom-logo-link" href="blog.html" rel="home">
+            <img alt="ScanQR Blog" class="custom-logo"
+              src="../assets/images/blog_wp-content_uploads_2022_07_scan-qr-logo.png" width="308" height="74" />
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <div class="site-content container clearfix" id="content">
+      <section class="content-single content-area" id="primary">
+        <main class="site-main" id="main" role="main">
+          <article class="post type-post status-publish format-standard has-post-thumbnail hentry">
+            <header class="entry-header dynamic-article-header">
+              <div class="entry-meta">
+                <span class="meta-date" id="article-date"></span>
+                <span class="meta-category" id="article-category"></span>
+              </div>
+              <h1 class="entry-title" id="article-title">Loading Article...</h1>
+            </header>
+
+            <div class="entry-content clearfix" id="article-body">
+              <img src="" alt="" id="article-image" class="featured-image" style="display:none;">
+              <div id="article-content">
+                <p>Please wait while the article content is being loaded.</p>
+              </div>
+              <div id="external-link-section" style="margin-top: 30px; display: none;">
+                <hr style="border: 0; border-top: 1px solid #eee; margin-bottom: 20px;">
+                <p><strong>External Resource:</strong></p>
+                <a id="external-link-btn" href="#" target="_blank" class="btn-primary"
+                  style="display: inline-block; padding: 10px 20px; background: #7c3aed; color: white; text-decoration: none; border-radius: 5px;">
+                  <i class="fas fa-external-link-alt"></i> Visit External Link
+                </a>
+              </div>
+            </div>
+          </article>
+        </main>
+      </section>
+
+      <section class="sidebar widget-area clearfix" id="secondary" role="complementary">
+        <aside class="widget widget_block clearfix">
+          <div class="wp-block-group">
+            <h2 class="wp-block-heading">Recent Posts</h2>
+            <ul class="wp-block-latest-posts__list wp-block-latest-posts" id="recent-posts-widget">
+              <!-- Loaded via JS -->
+            </ul>
+          </div>
+        </aside>
+      </section>
+    </div>
+
+    <div class="footer-wrap" id="footer">
+      <footer class="site-footer container clearfix" id="colophon" role="contentinfo">
+        <div class="site-info" id="footer-text">
+          <span class="credit-link">ScanQR Blog &copy; 2026</span>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const urlParams = new URLSearchParams(window.location.search);
+      const articleId = urlParams.get('id');
+      const articles = JSON.parse(localStorage.getItem('blog_articles')) || [];
+
+      const article = articles.find(a => a.id == articleId);
+
+      if (article) {
+        document.getElementById('page-title').innerText = `${article.title} - ScanQR Blog`;
+        document.getElementById('article-title').innerText = article.title;
+        document.getElementById('article-date').innerText = article.date;
+        document.getElementById('article-category').innerText = ` / ${article.category}`;
+        document.getElementById('article-content').innerHTML = article.content;
+
+        if (article.externalUrl) {
+          const linkSection = document.getElementById('external-link-section');
+          const linkBtn = document.getElementById('external-link-btn');
+          linkBtn.href = article.externalUrl;
+          linkSection.style.display = 'block';
+        }
+
+        if (article.image) {
+          const img = document.getElementById('article-image');
+          img.src = article.image;
+          img.alt = article.title;
+          img.style.display = 'block';
+        }
+      } else {
+        document.getElementById('article-title').innerText = 'Article Not Found';
+        document.getElementById('article-content').innerHTML = '<p>The requested article could not be found or has been deleted.</p><a href="blog.html">Return to Blog</a>';
+      }
+
+      // Load sidebar
+      const recentWidget = document.getElementById('recent-posts-widget');
+      articles.slice(0, 5).forEach(a => {
+        recentWidget.innerHTML += `<li><a href="article-viewer.html?id=${a.id}">${a.title}</a></li>`;
+      });
+    });
+  </script>
+  <script src="../assets/js/i18n.js"></script>
+</body>
+
+</html>

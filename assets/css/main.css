@@ -1,0 +1,452 @@
+@charset "UTF-8";
+
+/* ========================================
+   PREMIUM SAAS DESIGN SYSTEM - QR GENERATOR
+   ======================================== */
+
+:root {
+  /* ----------------------------------
+     Color Palette: Deep Space & Neon
+     ---------------------------------- */
+
+  /* Backgrounds */
+  --bg-deep: #0f172a;
+  /* Main Page Background (Deep Slate) */
+  --bg-card: rgba(30, 41, 59, 0.7);
+  /* Glass Card Background */
+  --bg-card-hover: rgba(51, 65, 85, 0.8);
+
+  /* Accents */
+  --accent-primary: #8b5cf6;
+  /* Violet Neon */
+  --accent-secondary: #06b6d4;
+  /* Cyan Neon */
+  --accent-glow: #d946ef;
+  /* fuschia glow */
+
+  /* Text */
+  --text-main: #f8fafc;
+  /* White/slate-50 */
+  --text-muted: #94a3b8;
+  /* Slate-400 */
+  --text-dark: #1e293b;
+  /* For light mode contexts if any */
+
+  /* Borders & Glass */
+  --border-glass: rgba(148, 163, 184, 0.1);
+  --border-neon: rgba(139, 92, 246, 0.5);
+  --glass-blur: blur(16px);
+
+  /* Shadows */
+  --shadow-glow: 0 0 20px rgba(139, 92, 246, 0.15);
+  --shadow-card: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+
+  /* Fonts */
+  --font-sans: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+/* ========================================
+   RESET & BASE STYLES
+   ======================================== */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-deep);
+  color: var(--text-main);
+  line-height: 1.6;
+  overflow-x: hidden;
+  /* Mesh Gradient Background */
+  background-image:
+    radial-gradient(at 0% 0%, hsla(253, 16%, 7%, 1) 0, transparent 50%),
+    radial-gradient(at 50% 0%, hsla(225, 39%, 30%, 1) 0, transparent 50%),
+    radial-gradient(at 100% 0%, hsla(339, 49%, 30%, 1) 0, transparent 50%);
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Typography Overrides */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--text-main);
+}
+
+h1 {
+  font-size: 3.5rem;
+  line-height: 1.1;
+  background: linear-gradient(135deg, #fff 0%, #cbd5e1 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+p {
+  color: var(--text-muted);
+}
+
+/* ========================================
+   COMPONENTS
+   ======================================== */
+
+/* 1. Navbar (Floating Pill) */
+.navbar {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  max-width: 1200px;
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-full);
+  padding: 1rem 2rem;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand img {
+  height: 40px;
+  /* Invert logo to white if it's black */
+  filter: brightness(0) invert(1);
+}
+
+.nav-link {
+  color: var(--text-muted);
+  font-weight: 500;
+  margin: 0 1rem;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--accent-secondary);
+  text-shadow: 0 0 10px rgba(6, 182, 212, 0.5);
+}
+
+/* 2. Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: none;
+  font-family: var(--font-sans);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--accent-primary), var(--accent-glow));
+  color: white;
+  box-shadow: 0 0 15px rgba(139, 92, 246, 0.3);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 25px rgba(139, 92, 246, 0.5);
+}
+
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-glass);
+  color: var(--text-main);
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--text-muted);
+}
+
+/* 3. Glass Cards */
+.card {
+  background: var(--bg-card);
+  backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+  position: relative;
+}
+
+.card:hover {
+  border-color: var(--border-neon);
+  box-shadow: var(--shadow-glow);
+}
+
+/* Card Header Override */
+.card-header {
+  background: transparent;
+  border-bottom: 1px solid var(--border-glass);
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.card-header h4 {
+  font-size: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* 4. Form Elements */
+.form-control,
+input[type="text"],
+input[type="url"],
+textarea {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-sm);
+  padding: 1rem;
+  color: var(--text-main);
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: var(--accent-secondary);
+  box-shadow: 0 0 0 3px rgba(6, 182, 212, 0.2);
+}
+
+/* File Upload */
+.image-upload {
+  border: 2px dashed var(--border-glass);
+  border-radius: var(--radius-md);
+  padding: 3rem;
+  text-align: center;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.image-upload:hover {
+  border-color: var(--accent-primary);
+  background: rgba(139, 92, 246, 0.05);
+}
+
+/* ========================================
+   LAYOUT: SPLIT SCREEN (HERO)
+   ======================================== */
+.hero-split {
+  display: flex;
+  min-height: 100vh;
+  padding-top: 100px;
+  /* Space for fixed navbar */
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.hero-left {
+  flex: 1;
+  padding: 4rem;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: calc(100vh - 100px);
+}
+
+.hero-right {
+  flex: 1;
+  padding: 4rem;
+  max-width: 600px;
+  height: calc(100vh - 100px);
+  overflow-y: auto;
+  /* Allow scrolling for tools if needed */
+}
+
+/* LASER SCANNING ANIMATION */
+@keyframes laserScan {
+  0% {
+    top: 0%;
+    opacity: 0;
+  }
+
+  10% {
+    opacity: 1;
+    box-shadow: 0 0 20px 2px var(--accent-secondary);
+  }
+
+  90% {
+    opacity: 1;
+    box-shadow: 0 0 20px 2px var(--accent-secondary);
+  }
+
+  100% {
+    top: 100%;
+    opacity: 0;
+  }
+}
+
+.laser-beam {
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background: var(--accent-secondary);
+  z-index: 10;
+  animation: laserScan 2s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* HOLOGRAPHIC UPLOAD ZONE */
+.upload-holographic {
+  position: relative;
+  border: 1px solid rgba(6, 182, 212, 0.3);
+  background: rgba(6, 182, 212, 0.05);
+  box-shadow: 0 0 15px rgba(6, 182, 212, 0.1) inset;
+  overflow: hidden;
+}
+
+.upload-holographic:hover {
+  border-color: var(--accent-secondary);
+  box-shadow: 0 0 30px rgba(6, 182, 212, 0.2) inset, 0 0 20px rgba(6, 182, 212, 0.1);
+}
+
+.upload-holographic::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: conic-gradient(from 0deg, transparent 0deg, rgba(6, 182, 212, 0.1) 90deg, transparent 180deg);
+  animation: hologramRotate 4s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes hologramRotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Glowing Text */
+.glow-text {
+  text-shadow: 0 0 20px rgba(139, 92, 246, 0.5);
+}
+
+/* ========================================
+   UTILITY CLASSES (Helpers)
+   ======================================== */
+.text-gradient {
+  background: linear-gradient(to right, var(--accent-secondary), var(--accent-primary));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.mt-5 {
+  margin-top: 3rem !important;
+}
+
+.mb-4 {
+  margin-bottom: 2rem !important;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .hero-split {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .hero-left,
+  .hero-right {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    padding: 2rem;
+  }
+
+  .navbar {
+    width: 95%;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+}
+
+/* Maintain original ID visibility/hiding for JS toggles matches */
+#backToTopBtn {
+  display: none;
+  /* Logic uses inline styles to show it, keeping default hidden */
+}
+
+/* ========================================
+   RTL SUPPORT (Arabic)
+   ======================================== */
+[dir="rtl"] body {
+  text-align: right;
+  direction: rtl;
+}
+
+[dir="rtl"] .hero-split {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .hero-right .card {
+  /* Ensure the card content flows correctly */
+  text-align: right;
+}
+
+[dir="rtl"] .btn i {
+  margin-left: 0.5rem;
+  margin-right: 0;
+}
+
+
+@media (max-width: 992px) {
+  [dir="rtl"] .hero-split {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 992px) {
+  [dir="rtl"] .hero-split {
+    flex-direction: column;
+  }
+}

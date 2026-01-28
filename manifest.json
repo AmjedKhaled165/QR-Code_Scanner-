@@ -1,0 +1,35 @@
+{
+  "name": "ScanQR",
+  "short_name": "ScanQR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f9fa",
+  "theme_color": "#2b6777",
+  "description": "A QR code scanning web application. This tool allows you to scan QR codes from image files or using a webcam.",
+  "categories": ["tools", "productivity", "utilities"],
+  "permissions": ["camera"],
+  "icons": [
+    {
+      "src": "icons/icon-192x192.9ab12c3a.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512x512.9ab12c3a.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshots/screenshot1.png",
+      "sizes": "640x480",
+      "type": "image/png"
+    },
+    {
+      "src": "screenshots/screenshot2.png",
+      "sizes": "640x480",
+      "type": "image/png"
+    }
+  ]
+}

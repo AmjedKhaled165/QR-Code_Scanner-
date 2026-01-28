@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1, user-scalable=no" name="viewport" />
+  <title>Gerador de Código QR Premium - ScanQR</title>
+  
+  <meta content="Crie códigos QR personalizados com logotipos, molduras e cores." name="description" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Core Styles -->
+  <link href="../assets/css/qr-code-generator_bootstrap_css_bootstrap.min.css" rel="stylesheet" />
+  <link href="../assets/css/npm_bootstrap-icons@1.5.0_font_bootstrap-icons.css" rel="stylesheet">
+  <link href="../assets/css/ajax_libs_font-awesome_6.4.0_css_all.min.css" rel="stylesheet" />
+
+  <!-- Generator Plugins -->
+  <link href="../assets/css/qr-code-generator_js_spectrum_spectrum.min.css" rel="stylesheet" />
+  <link href="../assets/css/qr-code-generator_js_ol_ol.css" rel="stylesheet" />
+  <link href="../assets/css/qr-code-generator_js_tempusdominus_css_tempus-dominus.min.css" rel="stylesheet" />
+  <link href="../assets/css/qr-code-generator_style.css" rel="stylesheet" />
+
+  <!-- Premium Theme -->
+  <link href="../assets/css/main.css" rel="stylesheet">
+
+  <style>
+    /* Page Specific Overrides to make Generator look good in Dark Mode */
+    body {
+      background-image: radial-gradient(at 0% 0%, hsla(253, 16%, 7%, 1) 0, transparent 50%), radial-gradient(at 50% 0%, hsla(225, 39%, 30%, 1) 0, transparent 50%), radial-gradient(at 100% 0%, hsla(339, 49%, 30%, 1) 0, transparent 50%);
+      background-color: var(--bg-deep);
+      color: var(--text-main);
+      padding-top: 100px;
+    }
+
+    .card {
+      background: var(--bg-card) !important;
+      border: 1px solid var(--border-glass) !important;
+      backdrop-filter: var(--glass-blur);
+    }
+
+    .nav-pills .nav-link {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text-muted);
+      border: 1px solid transparent;
+      margin: 0.2rem;
+      border-radius: 50px !important;
+    }
+
+    .nav-pills .nav-link.active {
+      background: var(--accent-primary) !important;
+      color: white !important;
+      box-shadow: 0 0 15px rgba(139, 92, 246, 0.4);
+    }
+
+    .form-control,
+    .form-select {
+      background-color: rgba(0, 0, 0, 0.3) !important;
+      border: 1px solid var(--border-glass) !important;
+      color: white !important;
+    }
+
+    .form-control:focus {
+      box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.25) !important;
+      border-color: var(--accent-primary) !important;
+    }
+  </style>
+
+  <script src="../assets/js/qr-code-generator_js_jquery-3.7.1.min.js"></script>
+</head>
+
+<body class="qrcdr">
+
+  <!-- Floating Navbar -->
+  <nav class="navbar">
+    <a class="navbar-brand" href="../index.html">
+      <img alt="logo" src="../assets/images/assets_scan-qr-logo.png" style="height:40px;" />
+    </a>
+    <div class="d-none d-lg-flex" style="display:flex; align-items: center; gap: 20px;">
+      <a class="nav-link" href="../index.html">Scanner</a>
+      <a class="nav-link active" href="qr-code-generator_pt-PT.html" style="color: var(--accent-secondary);">Generator</a>
+      <a class="nav-link" href="about.html">About</a>
+      <a class="nav-link" href="contact.html">Contact</a>
+    </div>
+    <button class="d-lg-none btn btn-secondary"><i class="bi bi-list"></i></button>
+  </nav>
+
+  <!-- Hero Title -->
+  <div class="container text-center mb-5">
+    <h1 class="display-4 fw-bold text-gradient">Gerador de Código QR</h1>
+    <p class="lead text-muted">Crie códigos QR premium personalizados.</p>
+  </div>

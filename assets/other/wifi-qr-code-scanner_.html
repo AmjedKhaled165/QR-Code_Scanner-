@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="color-scheme" content="only light">
+	    <title>WiFi QR Code Scanner Online | ScanQR</title>
+	    <meta name="description" content="The online WiFi QR code scanner tool helps you easily connect to a WiFi network by decoding details from a WiFi QR code, such as SSID and password." />
+	    <link rel="canonical" href="https://scanqr.org/wifi-qr-code-scanner/" />
+	    <meta http-equiv='content-language' content='en-us'>
+	    <meta property="og:locale" content="en_US" />
+	    <meta property="og:type" content="website" />
+	    <meta property="og:title" content="WiFi QR Code Scanner Online | ScanQR" />
+	    <meta property="og:description" content="The online WiFi QR code scanner tool helps you easily connect to a WiFi network by decoding details from a WiFi QR code, such as SSID and password." />
+	    <meta property="og:url" content="https://scanqr.org/wifi-qr-code-scanner/" />
+	    <meta property="og:site_name" content="Scan QR" />
+	    <meta property="og:image" content="../assets/sqr-43535.jpg" />
+	    <meta property="og:image:width" content="1520" />
+	    <meta property="og:image:height" content="800" />
+	    <meta name="twitter:card" content="summary_large_image" />
+	    <meta name="twitter:site" content="@" />
+	    <meta name="keywords" content="wifi qr code scanner, scan wifi qr code, scan wifi qr code on laptop, qr code scanner for wifi password">
+        <!-- Favicon-->
+        <link rel="icon" type="image/x-icon" href="../assets/favicon.png" />
+        <!-- Bootstrap icons-->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+        <!-- Core Scanner CSS-->
+        <link href="css/video-style.css" rel="stylesheet">
+        <!-- Core theme CSS (includes Bootstrap)-->
+        <link href="../css/styles.css" rel="stylesheet" />
+		<link href="css/qrUpload.2wq.css" rel="stylesheet" />
+        <!-- Upload Image CSS -->
+        <link rel="stylesheet" type="text/css" href="css/file-upload-styles.css">
+        <!-- PWA -->
+        <link rel="manifest" href="../manifest.json">
+        <!-- Link to external fonts using the link tag -->
+        <style type="text/css">@font-face {font-family:Roboto;font-style:normal;font-weight:400;src:url(/cf-fonts/s/roboto/5.0.11/cyrillic/400/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:Roboto;font-style:normal;font-weight:400;src:url(/cf-fonts/s/roboto/5.0.11/greek/400/normal.woff2);unicode-range:U+0370-03FF;font-display:swap;}@font-face {font-family:Roboto;font-style:normal;font-weight:400;src:url(/cf-fonts/s/roboto/5.0.11/greek-ext/400/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:Roboto;font-style:normal;font-weight:400;src:url(/cf-fonts/s/roboto/5.0.11/latin/400/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Roboto;font-style:normal;font-weight:400;src:url(/cf-fonts/s/roboto/5.0.11/latin-ext/400/normal.woff2);unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:Roboto;font-style:normal;font-weight:400;src:url(/cf-fonts/s/roboto/5.0.11/vietnamese/400/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:Roboto;font-style:normal;font-weight:400;src:url(/cf-fonts/s/roboto/5.0.11/cyrillic-ext/400/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C88,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}</style>
+       <style type="text/css">
+    body {
+        background-color: #f8f9fa;
+        font-family: 'Roboto', sans-serif;
+        font-size: 16px;
+        color: #202124 !important; /* Black text for better contrast */
+    }
+    .text-muted2 {
+    color: #5f6368;
+    }
+    .bg-grey {
+    background-color: #f0f0f0;
+    }
+
+    .py-5 {
+        padding-top: 0rem !important;
+        padding-bottom: 0rem !important;
+    }
+
+    .file-container .file-wrapper {
+        background-color: #ffffff;
+    }
+    .image-upload input {
+        cursor: pointer;
+    }
+
+    /* Hide the AddToAny vertical share bar when the screen is less than 981 pixels wide. */
+    @media screen and (max-width: 980px) {
+        .a2a_floating_style.a2a_vertical_style {
+            display: none;
+        }
+    }
+
+    /* Hide the AddToAny horizontal share bar when the screen is greater than 980 pixels wide. */
+    @media screen and (min-width: 981px) {
+        .a2a_floating_style.a2a_default_style {
+            display: none;
+        }
+    }
+    .ad-container {
+            background: #fff;
+            color: black;
+            padding: 10px 20px;
+            width: 100%;
+            max-width: 728px;
+            height: 90px;
+            box-sizing: border-box;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 1em;
+            transition: max-width 0.3s, height 0.3s;
+        }
+        .ad-content h1 {
+            font-size: 1.5em;
+            margin: 0;
+            flex-grow: 1;
+            text-align: left;
+        }
+        
+        @media (max-width: 600px) {
+            .ad-container {
+                max-width: 300px;
+                height: 100px;
+                flex-direction: column;
+                justify-content: center;
+                font-size: 0.9em;
+                padding: 5px 10px;
+            }
+            .ad-content h1 {
+                font-size: 1em;
+                margin-bottom: 5px;
+                text-align: center;
+            }
+            .ad-content a {
+                padding: 5px 10px;
+                font-size: 0.9em;
+                margin-top: 5px;
+                text-align: center;
+            }
+        }
+</style>
+   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5748023736699869"
+     crossorigin="anonymous"></script>
+     <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0NN5YC3Z5L"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-0NN5YC3Z5L');
+</script>
+    </head>
+    <body class="d-flex flex-column">
+        <main class="flex-shrink-0">
+            <!-- Navigation-->
+            <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom" >
+                <div class="container px-5">
+                    <a class="navbar-brand" href="/"><img src="../assets/scan-qr-logo.png" width="120" alt="logo" ></a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                            <li class="nav-item"><a class="nav-link" href="/">QR Code Scanner</a></li>
+                            <li class="nav-item"><a class="nav-link" href="https://scanqr.org/about">About</a></li>
+                            <li class="nav-item"><a class="nav-link" href="https://scanqr.org/contact">Contact</a></li>
+                            <li class="nav-item"><a class="btn btn-primary" href="/qr-code-generator/">QR Code Generator</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+            <!-- Header-->
+            <header class="py-5">
+                <div class="container px-5">
+                    <div class="row justify-content-center">
+                        <div class="col-lg-8 col-xxl-6">
+                            <div class="text-center my-5">
+                                <h1 class="fw-bolder mb-3">WiFi QR Code Scanner</h1>
+                                <p class="lead fw-normal text-muted mb-4">The WiFi QR code scanner tool helps you read WiFi QR codes. It provides information such as the network name, password, and security type. To use it, simply upload the QR code image.</p>
+                                <div class="d-grid gap-3 d-sm-flex justify-content-sm-center">
+    <a class="btn btn-primary btn-lg px-4 shadow-sm me-sm-3" href="#scan" aria-label="Scan QR Code"><i class="bi bi-qr-code-scan"></i> Scan now</a>
+    <a class="btn btn-secondary btn-lg px-4 shadow-sm" href="https://scanqr.org/qr-code-generator/#wifi" aria-label="Generate WiFi QR Code"><i class="bi bi-arrow-right"></i> Generate WiFi QR</a>
+                             </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+            <div align="center">
+            <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5748023736699869"
+     crossorigin="anonymous"></script>
+<!-- Responsive Global -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-5748023736699869"
+     data-ad-slot="2378429320"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+            <!-- About section one-->
+            <section class="py-5" id="scan">
+                <div class="container px-5 my-5">
+                    <div class="mb-5">
+                        <h2>Scan WiFi QR codes online</h2>
+                        <p class="lead fw-normal text-muted2 mb-0">Upload WiFi QR code image for network details</p>
+                    </div>
+                    <div class="row gx-5 align-items-start">
+                        <div class="col-lg-6">
+						<div class="card mb-4 rounded-3 shadow-sm">
+  <div class="card-header bg-white border-top border-5 border-primary border-bottom-0 py-3">
+      <h4 class="my-0 fw-normal"><i class="bi bi-check2-circle"></i> Select WiFi QR Image</h4>
+  </div>
+  <div class="card-body">
+    <div class="image-upload">
+        <input type="file" name="" id="qrImage" accept="image/*" onchange="fileValue(this)" >
+        <label for="logo" class="upload-field" id="file-label">
+            <div class="file-thumbnail">
+                <img id="image-preview" src="assets/upload-icon.svg" alt=""><br/>
+                <p class="lead" id="filename">
+                    <span>Drop or <b class="text-primary"><u>Browse</u></b></span>
+                </p>
+                <p class="mute"><i class="bi bi-check2-circle"></i> Valid image formats only</p>
+            </div>
+        </label>
+    </div>
+	<div id="errorAlert" class="alert alert-danger mt-4 d-none"></div> <!-- Error alert element -->
+  </div>
+  <div class="card-footer border-0 bg-white text-muted">
+    <small class="text-muted2"><i class="bi bi-info-circle"> Your privacy is protected! No data is transmitted or stored.</i></small>
+  </div>
+</div>
+						</div>
+                        <div class="col-lg-6">
+                         <div class="card mb-4 rounded-3 shadow-sm">
+  <div class="card-header bg-white border-top border-5 border-success border-bottom-0 py-3">
+  <h4 class="my-0 fw-normal"><i class="bi bi-upc-scan"></i> Scanned Data</h4>
+  </div>
+  <div class="card-body">
+    <p><strong>SSID:</strong> <span id="ssid"></span></p><hr>
+      <p><strong>Password:</strong> <span id="password"></span></p><hr>
+      <p><strong>Network Type:</strong> <span id="networkType"></span></p><hr>
+      <p><strong>Hidden:</strong> <span id="hidden"></span></p><hr>
+  </div>
+  <div class="card-footer border-0 bg-white">
+     <small class="text-muted2"><i class="bi bi-reception-4"></i> You can connect to the WiFi network using the decoded information.</small>
+  </div>
+</div>   
+						</div>
+                    </div>
+                    
+                    <div align="center">
+            <div class="ad-container container-fluid border mt-4">
+    <div class="ad-content row w-100 no-gutters align-items-center d-flex justify-content-between">
+        <h3 class="col-12 col-md-6 text-center text-md-left"><i class=" text-primary bi bi-qr-code-scan"></i> WiFi QR Scanner App</h3>
+        <a class="btn btn-primary col-12 col-md-4 text-center" href="https://play.google.com/store/apps/details?id=org.scanqr.scanner" target="_blank"><i class="bi bi-download"></i> Download App</a>
+    </div>
+</div>
+
+            </div>
+                     <!-- Call to action-->
+                    <aside class="bg-grey shadow-sm rounded-3 p-4 p-sm-5 mt-5">
+                        <div class="d-flex align-items-center justify-content-between flex-column flex-xl-row text-center text-xl-start">
+                            <div class="mb-4 mb-xl-0">
+                                <div class="fs-3 fw-bold">Need to scan other types of QR codes?</div>
+                                <div>WiFi QR code scanner only scans WiFi QR codes. For other QR code types, please visit <a href="https://scanqr.org" target="_blank">scanqr.org</a>.</div>
+                            </div>
+                            <div class="ms-xl-4">
+                                <div class="input-group mb-2">
+                                     <a class="btn btn-primary btn-lg px-4 shadow-sm" href="/" aria-label="Scan QR Code">Scan now <i class="bi bi-arrow-right"></i></a>
+                                </div>
+                                <div class="small">We care about privacy, and will never share your data.</div>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+            </section>
+        </main>
+        <!-- Footer-->
+        <footer class="bg-grey py-4 mt-auto">
+            <div class="container px-5">
+                <div class="row align-items-center justify-content-between flex-column flex-sm-row">
+                    <div class="col-auto"><div class="small m-0">Copyright &copy; ScanQR 2026</div></div>
+                    <div class="col-auto">
+                        <a class="small" href="https://scanqr.org/privacy-policy">Privacy</a>
+                        <span class="mx-1">&middot;</span>
+                        <a class="small" href="https://scanqr.org/terms">Terms</a>
+                        <span class="mx-1">&middot;</span>
+                        <a class="small" href="https://scanqr.org/contact">Contact</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="js/scripts.js"></script>
+		 <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/jsqr/dist/jsQR.min.js"></script>
+        <script src="js/qrUploader.js"></script>
+        <script src="js/wifiscanner.js"></script>
+        <!-- AddToAny BEGIN -->
+<div class="a2a_kit a2a_kit_size_32 a2a_floating_style a2a_vertical_style" style="left:0px; top:150px;">
+<a class="a2a_button_facebook"></a>
+<a class="a2a_button_twitter"></a>
+<a class="a2a_button_linkedin"></a>
+<a class="a2a_button_copy_link"></a>
+</div>
+<div class="a2a_kit a2a_kit_size_32 a2a_floating_style a2a_default_style" style="left:50%; transform:translateX(-50%);">
+<a class="a2a_button_facebook"></a>
+<a class="a2a_button_twitter"></a>
+<a class="a2a_button_whatsapp"></a>
+<a class="a2a_button_facebook_messenger"></a>
+</div>
+<script async src="https://static.addtoany.com/menu/page.js"></script>
+<!-- AddToAny END -->
+
+    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9c31a1fffe830200',t:'MTc2OTI3OTc0OQ=='};var a=document.createElement('script');a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

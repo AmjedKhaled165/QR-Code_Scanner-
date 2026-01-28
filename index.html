@@ -1,0 +1,602 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport" />
+  <meta content="only light" name="color-scheme" />
+  <title>QR Code Scanner Premium - ScanQR</title>
+
+  <meta content="Free Premium QR Code Scanner & Generator. High-performance, secure, and privacy-focused."
+    name="description">
+
+  <!-- JSON-LD SEO Schema (Expanded) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "name": "ScanQR Premium",
+          "url": "https://scanqr.org",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://scanqr.org/search?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "ScanQR Premium Utility",
+          "applicationCategory": "UtilitiesApplication",
+          "operatingSystem": "All",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          "featureList": "QR Code Scanning, QR Code Generation, WiFi QR, vCard Scanning"
+        },
+        {
+          "@type": "SiteNavigationElement",
+          "name": "Scanner",
+          "url": "https://scanqr.org/#scan"
+        },
+        {
+          "@type": "SiteNavigationElement",
+          "name": "Generator",
+          "url": "https://scanqr.org/pages/qr-code-generator.html"
+        },
+        {
+          "@type": "SiteNavigationElement",
+          "name": "FAQ",
+          "url": "https://scanqr.org/#faq"
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [{
+              "@type": "Question",
+              "name": "How do I scan a QR code online?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can scan a QR code by uploading an image into the drop zone or using your device's webcam directly in the browser."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is my data private?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. ScanQR processes all data locally on your device using WebAssembly. No images are uploaded to any server."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is this service free to use?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, ScanQR is 100% free for both personal and commercial use with no hidden fees."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
+  <!-- Global Language Indexing -->
+  <link rel="alternate" hreflang="x-default" href="https://scanqr.org/" />
+  <link rel="alternate" hreflang="en" href="https://scanqr.org/index.html" />
+  <link rel="alternate" hreflang="ar" href="https://scanqr.org/pages/qr-code-generator_ar.html" />
+  <link rel="alternate" hreflang="de" href="https://scanqr.org/pages/qr-code-generator_de-DE.html" />
+  <link rel="alternate" hreflang="es" href="https://scanqr.org/pages/qr-code-generator_es-ES.html" />
+  <link rel="alternate" hreflang="fr" href="https://scanqr.org/pages/qr-code-generator_fr-FR.html" />
+
+  <!-- Original Meta Tags Preserved -->
+  <link href="https://scanqr.org/" rel="canonical" />
+  <meta content="en-us" http-equiv="content-language" />
+  <meta content="website" property="og:type" />
+  <meta content="QR Code Scanner Online" property="og:title" />
+  <meta content="QR code scanner online." property="og:description" />
+  <meta content="https://scanqr.org/" property="og:url" />
+  <meta content="Scan QR" property="og:site_name" />
+  <meta content="assets/sqr-43535.jpg" property="og:image" />
+
+  <!-- Fonts: Google Fonts (Plus Jakarta Sans, Inter, JetBrains Mono) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Icons -->
+  <link href="assets/css/npm_bootstrap-icons@1.10.5_font_bootstrap-icons.css" rel="stylesheet" />
+
+  <!-- Bootstrap 5 CDN (Required for Grid/Utilities) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
+
+  <!-- Original Styles (Order matters: Load original first, then override with main.css) -->
+  <link href="assets/css/css_video-style.css" rel="stylesheet" />
+  <!-- We replaced main.css content, so this is now our Premium Theme -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/css_file-upload-styles.css" rel="stylesheet" type="text/css" />
+
+  <link href="assets/other/manifest.json" rel="manifest" />
+
+  <!-- Google Scripts Preserved -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5748023736699869"
+    crossorigin="anonymous"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0NN5YC3Z5L"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-0NN5YC3Z5L');
+  </script>
+</head>
+
+<body>
+
+  <!-- 1. Floating Glass Navbar -->
+  <nav class="navbar">
+    <a class="navbar-brand" href="index.html">
+      <!-- Logo -->
+      <img alt="logo" src="assets/images/assets_scan-qr-logo.png" />
+    </a>
+
+    <!-- Simple Desktop Nav (Hidden on Mobile) -->
+    <div class="d-none d-lg-flex" style="display:flex; align-items: center; gap: 20px;">
+      <a class="nav-link" href="pages/image-qr-code-scanner.html" data-i18n="nav.scanner">Scanner</a>
+      <a class="nav-link" href="pages/qr-code-generator.html" data-i18n="nav.generator">Generator</a>
+      <a class="nav-link" href="pages/about.html" data-i18n="nav.about">About</a>
+      <a class="nav-link" href="pages/contact.html" data-i18n="nav.contact">Contact</a>
+
+      <!-- Language Dropdown (10 Languages) -->
+      <div class="dropdown">
+        <button class="btn btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false"
+          id="langDropdownBtn"
+          style="background: rgba(139, 92, 246, 0.2); border: 1px solid var(--accent-primary); color: white; padding: 6px 12px;">
+          <i class="bi bi-globe"></i> <span data-i18n="currentLang">English</span>
+        </button>
+        <ul class="dropdown-menu dropdown-menu-dark dropdown-menu-end">
+          <li><a class="dropdown-item lang-option" href="#" data-lang="ar">العربية</a></li>
+          <li><a class="dropdown-item lang-option" href="#" data-lang="de">Deutsch</a></li>
+          <li><a class="dropdown-item lang-option active" href="#" data-lang="en">English</a></li>
+          <li><a class="dropdown-item lang-option" href="#" data-lang="es">Español</a></li>
+          <li><a class="dropdown-item lang-option" href="#" data-lang="fr">Français</a></li>
+          <li><a class="dropdown-item lang-option" href="#" data-lang="it">Italiano</a></li>
+          <li><a class="dropdown-item lang-option" href="#" data-lang="pl">Polski</a></li>
+          <li><a class="dropdown-item lang-option" href="#" data-lang="pt">Português</a></li>
+          <li><a class="dropdown-item lang-option" href="#" data-lang="tr">Türkçe</a></li>
+          <li><a class="dropdown-item lang-option" href="#" data-lang="zh">简体中文</a></li>
+        </ul>
+      </div>
+
+      <a href="pages/qr-code-scanner.html" class="ms-3">
+        <button class="btn btn-primary" type="button">
+          <i class="bi bi-download me-2"></i> App
+        </button>
+      </a>
+    </div>
+
+    <!-- Mobile Menu Toggle (Simplified) -->
+    <button class="d-lg-none btn btn-secondary"
+      onclick="document.getElementById('mobileMenu').classList.toggle('d-none')">
+      <i class="bi bi-list"></i>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu Dropdown (Hidden by default) -->
+  <div id="mobileMenu" class="d-none"
+    style="position:fixed; top:90px; left:5%; width:90%; background:var(--bg-card); backdrop-filter:blur(12px); padding:2rem; border-radius:12px; border:1px solid var(--border-glass); z-index:999;">
+    <a class="nav-link d-block py-2" href="pages/image-qr-code-scanner.html">Scanner</a>
+    <a class="nav-link d-block py-2" href="pages/qr-code-generator.html" data-i18n="nav.generator">Generator</a>
+    <a class="nav-link d-block py-2" href="pages/about.html">About</a>
+    <a class="nav-link d-block py-2" href="pages/contact.html">Contact</a>
+  </div>
+
+  <!-- 2. SPLIT SCREEN HERO (The "Premium" Look) -->
+  <!-- Semantic Main Wrapper -->
+  <main class="hero-split">
+
+    <!-- LEFT: Value Proposition -->
+    <div class="hero-left">
+      <span
+        style="color:var(--accent-secondary); font-weight:600; letter-spacing:1px; margin-bottom:1rem; display:block;"
+        class="animate-fade-in">
+        <span data-i18n="hero.tag">NEXT GEN SCANNING</span>
+      </span>
+      <h1 class="animate-fade-in-up" style="margin-bottom: 1.5rem;">
+        <span data-i18n="hero.title">Free Online QR Code Scanner</span> <br>
+        <span class="text-gradient" data-i18n="hero.instant">Instant & Secure.</span>
+      </h1>
+      <p class="animate-fade-in-up" style="font-size: 1.1rem; margin-bottom: 2.5rem; opacity: 0.8;"
+        data-i18n="hero.subtitle">
+        The most advanced QR code scanner on the web. Scan from images, webcam, or screenshots instantly. No app
+        download required. 100% Client-side privacy.
+      </p>
+
+      <div class="d-flex gap-3 animate-fade-in-up">
+        <a href="#webcamScanner" class="btn btn-primary">
+          <i class="bi bi-camera-video-fill me-2"></i><span data-i18n="hero.webcam">Use Webcam</span>
+        </a>
+        <a href="pages/qr-code-generator.html" class="btn btn-secondary">
+          <span data-i18n="hero.generateQR">Generate QR</span> <i class="bi bi-arrow-right ms-2"></i>
+        </a>
+      </div>
+
+      <!-- Quick Stats / Trust (Optional Visuals) -->
+      <div style="margin-top: 4rem; display: flex; gap: 2rem; opacity: 0.6;">
+        <div>
+          <h3 style="font-size: 1.5rem; margin-bottom:0;">1M+</h3>
+          <small data-i18n="stats.scansDaily">Scans Daily</small>
+        </div>
+        <div>
+          <h3 style="font-size: 1.5rem; margin-bottom:0;">0s</h3>
+          <small data-i18n="stats.latency">Latency</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: The Scanner Tool (Moved from #scan section) -->
+    <div class="hero-right">
+
+      <!-- IMAGE SCANNER SECTION (Re-using ID "scan" for JS compatibility) -->
+      <section id="scan" class="mb-5">
+        <div class="card">
+          <div class="card-header">
+            <h4>
+              <i class="bi bi-image" style="color: var(--accent-secondary);"></i>
+              <span data-i18n="scan.title">Scan from Image</span>
+            </h4>
+          </div>
+          <div class="card-body">
+            <!-- Existing File Selector Structure -->
+            <div class="image-upload upload-holographic">
+              <input id="file-selector" name="" onchange="fileValue(this)" type="file"
+                style="opacity: 0; position: absolute; inset: 0; width:100%; height:100%; cursor: pointer;" />
+              <label class="upload-field" for="file" id="file-label">
+                <div class="file-thumbnail">
+                  <i class="bi bi-cloud-upload glow-text" style="font-size: 3rem; color: var(--accent-primary);"></i>
+                  <br /><br />
+                  <h3 id="filename" style="font-size: 1.2rem; color: var(--text-main);">
+                    <span data-i18n="scan.dragDrop">Drag & Drop QR Image</span>
+                  </h3>
+                  <p class="text-muted small">
+                    Supports JPG, PNG, WEBP
+                  </p>
+                </div>
+              </label>
+              <!-- Preview moved out or handled by JS on 'image-preview' src change -->
+              <img alt="" id="image-preview" src=""
+                style="max-height: 200px; display:none; margin: 1rem auto; border-radius: 8px;" />
+            </div>
+
+            <!-- Result Area -->
+            <div class="mt-4">
+              <label class="text-muted small mb-2 d-block" data-i18n="scan.scannedResult">Scanned Result</label>
+              <textarea class="form-control" id="file-qr-result" rows="3" placeholder="...Result will appear here"
+                data-i18n-placeholder="scan.resultPlaceholder"></textarea>
+              <button class="btn btn-primary w-100 mt-3" onclick="copyReult()">
+                <i class="bi bi-clipboard me-2"></i><span data-i18n="scan.copyResults">Copy Text</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WEBCAM SCANNER SECTION (Re-using ID "webcamScanner") -->
+      <section id="webcamScanner">
+        <div class="card">
+          <div class="card-header">
+            <h4>
+              <i class="bi bi-camera-video" style="color: var(--accent-primary);"></i>
+              <span data-i18n="webcam.title">Webcam Scanner</span>
+            </h4>
+          </div>
+          <div class="card-body">
+            <div style="position: relative; overflow: hidden; border-radius: 8px;">
+              <!-- LASER BEAM OVERLAY -->
+              <div class="laser-beam"></div>
+
+              <div class="img-thumbnail bg-transparent border-0" id="example"
+                style="min-height: 200px; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,0.3); width: 100%;">
+                <p class="text-muted small text-center" style="margin: 0;">
+                  <i class="bi bi-info-circle mb-1 d-block" style="font-size: 1.5rem;"></i>
+                  <span data-i18n="webcam.cameraFeedPlaceholder">Camera feed will appear here</span>
+                </p>
+              </div>
+            </div>
+
+            <button class="btn btn-secondary w-100 mt-3" onclick="callCamera()">
+              <i class="bi bi-power me-2"></i><span data-i18n="webcam.openCamera">Start Camera</span>
+            </button>
+
+            <div class="mt-4">
+              <textarea class="form-control" id="qrContent" rows="3" placeholder="...Webcam scan result"
+                data-i18n-placeholder="webcam.resultPlaceholder"></textarea>
+              <button class="btn btn-primary w-100 mt-3" onclick="copyReultCamera()">
+                <i class="bi bi-clipboard me-2"></i><span data-i18n="btn.copy">Copy</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- 3. Additional Content (Below Fold) -->
+  <section class="py-5" id="readqrdata" style="background: rgba(0,0,0,0.2);">
+    <div class="container" style="max-width: 1000px; margin: 0 auto; padding: 2rem;">
+      <div class="row align-items-center">
+        <div class="col-lg-6 mb-4">
+          <h2 class="fw-bold mb-4" data-i18n="types.title">Supported QR Code Types</h2>
+          <p data-i18n="types.subtitle">We support all standard QR code formats including URL, Text, WiFi, vCard, and
+            more.</p>
+
+          <div
+            style="background: var(--bg-card); padding: 1.5rem; border-radius: var(--radius-md); border: 1px solid var(--border-glass);">
+            <div class="d-flex align-items-center mb-3">
+              <i class="bi bi-wifi fs-4 me-3 text-gradient"></i>
+              <div>
+                <h3 class="h6 fw-bold mb-0" data-i18n="types.wifi">WiFi QR Code</h3>
+                <p class="small text-muted mb-0" data-i18n="types.wifiDesc">Connect instantly without typing passwords.
+                </p>
+              </div>
+            </div>
+            <div class="d-flex align-items-center mb-3">
+              <i class="bi bi-geo-alt fs-4 me-3 text-gradient"></i>
+              <div>
+                <h3 class="h6 fw-bold mb-0" data-i18n="types.location">Location QR Code</h3>
+                <p class="small text-muted mb-0" data-i18n="types.locationDesc">Open coordinates directly in Maps.</p>
+              </div>
+            </div>
+            <div class="d-flex align-items-center">
+              <i class="bi bi-person-badge fs-4 me-3 text-gradient"></i>
+              <div>
+                <h3 class="h6 fw-bold mb-0" data-i18n="types.vcard">Contact vCard QR</h3>
+                <p class="small text-muted mb-0" data-i18n="types.vcardDesc">Save contacts with a single scan.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 text-center">
+          <img src="assets/images/qr-types-payloads.jpg" class="img-fluid rounded-3 shadow-lg"
+            style="border: 1px solid var(--border-glass);" alt="QR Types">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="py-5" style="max-width: 800px; margin: 0 auto; padding: 2rem;">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold" data-i18n="faq.title">Frequently Asked Questions</h2>
+    </div>
+    <div class="accordion" id="accordionExample">
+
+      <!-- Item 1 -->
+      <div class="accordion-item"
+        style="background: transparent; border: none; border-bottom: 1px solid var(--border-glass); margin-bottom: 1rem;">
+        <h2 class="accordion-header" id="headingOne">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne"
+            aria-expanded="true" aria-controls="collapseOne"
+            style="background: transparent; color: var(--text-main); box-shadow: none;">
+            <span data-i18n="faq.q1">How do I scan a QR code online?</span>
+          </button>
+        </h2>
+        <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
+          data-bs-parent="#accordionExample">
+          <div class="accordion-body text-muted" data-i18n="faq.a1">
+            You can scan a QR code in two ways:
+            <ol class="mt-2">
+              <li><strong>Upload Image:</strong> Drag and drop your QR code image into the box above, or click to select
+                a file.</li>
+              <li><strong>Use Camera:</strong> Click the "Start Camera" button to use your device's webcam to scan a
+                physical QR code in real-time.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="accordion-item"
+        style="background: transparent; border: none; border-bottom: 1px solid var(--border-glass); margin-bottom: 1rem;">
+        <h2 class="accordion-header" id="headingTwo">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+            data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo"
+            style="background: transparent; color: var(--text-main); box-shadow: none;">
+            <span data-i18n="faq.q2">Is my data private?</span>
+          </button>
+        </h2>
+        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+          data-bs-parent="#accordionExample">
+          <div class="accordion-body text-muted" data-i18n="faq.a2">
+            <strong>Yes, absolutely.</strong> ScanQR uses advanced WebAssembly technology to process your QR codes
+            locally in your browser. Your images and data are never uploaded to our servers. What happens on your device
+            stays on your device.
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="accordion-item"
+        style="background: transparent; border: none; border-bottom: 1px solid var(--border-glass); margin-bottom: 1rem;">
+        <h2 class="accordion-header" id="headingThree">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+            data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree"
+            style="background: transparent; color: var(--text-main); box-shadow: none;">
+            <span data-i18n="faq.q3">What types of QR codes can I scan?</span>
+          </button>
+        </h2>
+        <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+          data-bs-parent="#accordionExample">
+          <div class="accordion-body text-muted" data-i18n="faq.a3">
+            Our scanner supports all standard QR code types, including:
+            <ul class="mt-2 mb-0">
+              <li>Website URLs (Links)</li>
+              <li>Plain Text</li>
+              <li>WiFi Network Credentials</li>
+              <li>Contact Cards (vCard)</li>
+              <li>Email Addresses, Phone Numbers, and SMS</li>
+              <li>Locations (Coordinates)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 4 -->
+      <div class="accordion-item"
+        style="background: transparent; border: none; border-bottom: 1px solid var(--border-glass); margin-bottom: 1rem;">
+        <h2 class="accordion-header" id="headingFour">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+            data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour"
+            style="background: transparent; color: var(--text-main); box-shadow: none;">
+            <span data-i18n="faq.q4">Is this service free to use?</span>
+          </button>
+        </h2>
+        <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
+          data-bs-parent="#accordionExample">
+          <div class="accordion-body text-muted" data-i18n="faq.a4">
+            Yes! ScanQR is 100% free to use for both personal and commercial purposes. There are no limits on the number
+            of scans or generations.
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 5 -->
+      <div class="accordion-item"
+        style="background: transparent; border: none; border-bottom: 1px solid var(--border-glass); margin-bottom: 1rem;">
+        <h2 class="accordion-header" id="headingFive">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+            data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive"
+            style="background: transparent; color: var(--text-main); box-shadow: none;">
+            <span data-i18n="faq.q5">Does it work on mobile devices?</span>
+          </button>
+        </h2>
+        <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive"
+          data-bs-parent="#accordionExample">
+          <div class="accordion-body text-muted" data-i18n="faq.a5">
+            Yes, our scanner is fully responsive and works perfectly on smartphones (iOS and Android) and tablets. You
+            can use your phone's camera directly within the browser without installing any app.
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 6 -->
+      <div class="accordion-item"
+        style="background: transparent; border: none; border-bottom: 1px solid var(--border-glass); margin-bottom: 1rem;">
+        <h2 class="accordion-header" id="headingSix">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+            data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix"
+            style="background: transparent; color: var(--text-main); box-shadow: none;">
+            <span data-i18n="faq.q6">Why isn't my QR code scanning?</span>
+          </button>
+        </h2>
+        <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix"
+          data-bs-parent="#accordionExample">
+          <div class="accordion-body text-muted" data-i18n="faq.a6">
+            If scanning fails, ensure that:
+            <ul class="mt-2 mb-0">
+              <li>The image is clear and well-lit.</li>
+              <li>Thinking QR code is not damaged or too blurry.</li>
+              <li>There is sufficient contrast between the QR code and the background.</li>
+              <li>You have granted camera permissions if using the webcam.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-5 mt-5" style="border-top: 1px solid var(--border-glass);">
+    <div class="container text-center">
+      <!-- Semantic Quick Links for Sitelinks -->
+      <nav class="mb-4" aria-label="Quick Links">
+        <a href="#scan" class="text-decoration-none text-muted mx-2" data-i18n="nav.scanner">Scanner</a> |
+        <a href="#webcamScanner" class="text-decoration-none text-muted mx-2" data-i18n="webcam.title">Webcam</a> |
+        <a href="pages/qr-code-generator.html" class="text-decoration-none text-muted mx-2"
+          data-i18n="nav.generator">Generator</a> |
+        <a href="#accordionExample" class="text-decoration-none text-muted mx-2" data-i18n="faq.title">FAQ</a>
+      </nav>
+      <p class="text-muted small" data-i18n="footer.copyright">© 2026 ScanQR Premium. All rights reserved.</p>
+      <div class="d-flex justify-content-center gap-3">
+        <a href="pages/privacy-policy.html" class="text-muted small" data-i18n="footer.privacy">Privacy</a>
+        <a href="pages/terms.html" class="text-muted small" data-i18n="footer.terms">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- REQUIRED SCRIPTS (Preserved) -->
+  <script src="assets/js/npm_bootstrap@5.1.3_dist_js_bootstrap.bundle.min.js"></script>
+
+  <!-- Core Logic Hooks -->
+  <video id="qr-video" style="display:none;"></video>
+  <span id="cam-qr-result-timestamp" style="display:none;"></span>
+
+  <script>
+    window.onload = function () {
+      if (typeof qrcode !== 'undefined') {
+        qrcode.callback = function (data) { console.log("QR Decoded: ", data); };
+      }
+    };
+  </script>
+
+  <script src="assets/js/js_jquery-3.5.1.min.js"></script>
+  <!-- <script async src="bootstrap/js/bootstrap.min.js"></script> removed redundant bootstrap load -->
+
+  <script defer src="assets/js/scanQRCode_js_input_script.js"></script>
+  <script defer src="assets/js/scanQRCode_js_webcam.min.js"></script>
+  <script defer src="assets/js/scanQRCode_js_effect.js"></script>
+
+  <script src="assets/js/npm_jsqr_dist_jsQR.min.js"></script>
+  <script src="assets/js/scanQRCode_js_qr_gf256poly.js"></script>
+  <script async src="js/lazysizes.min.js"></script>
+  <script defer src="assets/js/scanQRCode_js_qr_all1.js"></script>
+  <script defer src="assets/js/scanQRCode_js_qr_all2.js"></script>
+  <script defer src="assets/js/scanQRCode_js_qr_all3.js"></script>
+
+  <!-- Inline Logic Preserved -->
+  <script>
+    function copyReult() {
+      var copyText = document.getElementById("file-qr-result");
+      copyText.select();
+      copyText.setSelectionRange(0, 99999);
+      document.execCommand("copy");
+    }
+    function copyReultCamera() {
+      var copyText = document.getElementById("qrContent");
+      copyText.select();
+      copyText.setSelectionRange(0, 99999);
+      document.execCommand("copy");
+    }
+
+    // Logic to highlight Active Tab
+    $(document).ready(function () {
+      if (window.location.href.indexOf("scan-qr-code") > -1) {
+        document.getElementById("scan").classList.add("activeTab");
+      }
+    });
+
+    // Back to top button logic (preserved element even if hidden)
+    document.addEventListener('DOMContentLoaded', () => {
+      // Placeholder for existing logic if any element expects it
+      // Original used #backToTopBtn which we didn't include visually but JS references it.
+      // Let's add a hidden one to prevent JS errors.
+    });
+  </script>
+
+  <div id="backToTopBtn" style="display:none;"></div> <!-- Filler to prevent JS errors -->
+
+  <!-- Core theme JS -->
+  <script src="assets/js/js_scripts.js"></script>
+  <script src="assets/js/js_fileValue.js"></script>
+  <!-- Internationalization System -->
+  <script src="assets/js/i18n.js"></script>
+
+</body>
+
+</html>

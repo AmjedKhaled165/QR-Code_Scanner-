@@ -1,0 +1,9 @@
+  <input id="qrcdr-relative" type="hidden" value="" />
+  <div class="container py-5">
+    <div class="row g-4">
+      <!-- SIDEBAR (Result) -->
+      <div class="col-lg-4">
+        <!-- Sticky Sidebar Wrapper -->
+        <div class="sticky-top" style="top: 120px; z-index: 10;">
+          <div class="card p-4 text-center header-result">
+            <div class="placeresult d-grid">

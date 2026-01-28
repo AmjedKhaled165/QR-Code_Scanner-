@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ScanQR - Admin Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+  <div class="dashboard-container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <img src="../assets/images/blog_wp-content_uploads_2022_07_scan-qr-logo.png" alt="ScanQR Logo" class="logo">
+        <span class="version">v1.0</span>
+      </div>
+      <nav class="nav-menu">
+        <a href="#" class="nav-item active" data-view="overview">
+          <i class="fas fa-home"></i>
+          <span>Overview</span>
+        </a>
+        <a href="#" class="nav-item" data-view="all-articles">
+          <i class="fas fa-newspaper"></i>
+          <span>Articles</span>
+        </a>
+        <a href="#" class="nav-item" data-view="article-form">
+          <i class="fas fa-plus-circle"></i>
+          <span>Add New</span>
+        </a>
+        <a href="../pages/blog.html" class="nav-item">
+          <i class="fas fa-external-link-alt"></i>
+          <span>View Blog</span>
+        </a>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="user-profile">
+          <div class="avatar">A</div>
+          <div class="user-info">
+            <p class="name">Admin User</p>
+            <p class="role">Administrator</p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header class="top-bar">
+        <div class="search-bar">
+          <i class="fas fa-search"></i>
+          <input type="text" placeholder="Search articles...">
+        </div>
+        <div class="top-actions">
+          <button class="btn-primary" id="addNewBtn"><i class="fas fa-plus"></i> New Article</button>
+        </div>
+      </header>
+
+      <!-- Dynamic Views -->
+      <div id="view-overview" class="view active">
+        <h1 class="view-title">Dashboard Overview</h1>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon purple"><i class="fas fa-file-alt"></i></div>
+            <div class="stat-info">
+              <h3>Total Articles</h3>
+              <p id="totalArticles">0</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="recent-articles-section">
+          <div class="section-header">
+            <h2>Recent Articles</h2>
+            <button class="btn-link" id="viewAllBtn">View All</button>
+          </div>
+          <div class="articles-table">
+            <table>
+              <thead>
+                <tr>
+                  <th>Title</th>
+                  <th>Status</th>
+                  <th>Date</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="recentArticlesTable">
+                <!-- Loaded via JS -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Add/Edit Article View -->
+      <div id="view-article-form" class="view">
+        <h1 class="view-title" id="formTitle">Create New Article</h1>
+        <form id="articleForm" class="article-form">
+          <input type="hidden" id="editIndex" value="-1">
+          <div class="form-group">
+            <label for="title">Article Title</label>
+            <input type="text" id="title" placeholder="Enter article title" required>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="category">Category</label>
+              <select id="category">
+                <option value="how-to">How To</option>
+                <option value="tips">Tips</option>
+                <option value="news">News</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="image">Featured Image</label>
+              <div class="image-upload-wrapper">
+                <input type="text" id="image" placeholder="Image URL (or upload below)">
+                <div class="file-input-container">
+                  <input type="file" id="imageFile" accept="image/*" hidden>
+                  <button type="button" class="btn-secondary" onclick="document.getElementById('imageFile').click()">
+                    <i class="fas fa-upload"></i> Upload from Device
+                  </button>
+                  <span id="fileName" class="file-name"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="externalUrl">External Link (Facebook, Source, etc.)</label>
+            <input type="text" id="externalUrl" placeholder="https://facebook.com/your-page">
+          </div>
+          <div class="form-group">
+            <label for="excerpt">Excerpt (Short Description)</label>
+            <textarea id="excerpt" rows="3" placeholder="Enter a short summary..."></textarea>
+          </div>
+          <div class="form-group">
+            <label for="content">Full Content (HTML allowed)</label>
+            <textarea id="content" rows="10" placeholder="Write your article content here..."></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="button" class="btn-secondary" id="cancelBtn">Cancel</button>
+            <button type="submit" class="btn-primary">Save Article</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- All Articles View -->
+      <div id="view-all-articles" class="view">
+        <h1 class="view-title">My Articles</h1>
+        <div class="articles-list-grid" id="articlesGrid">
+          <!-- Cards loaded via JS -->
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Notification -->
+  <div id="notification" class="notification"></div>
+
+  <script src="js/dashboard.js"></script>
+</body>
+
+</html>
